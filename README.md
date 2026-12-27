@@ -12,6 +12,10 @@ Building practical AI automations, developer tools, and games in public. Targeti
 
 TypeScript/Node automated research and script agent powered by Gemini API, with a 5-check deterministic QA grader, local `n8n` human approval gate, and Google Sheets output. 30/30 tests passing, ~1.5s live runs, $0 API cost.
 
+**[support-ticket-sorter](https://github.com/EthansCodeHQ/support-ticket-sorter)**
+
+TypeScript/Node project that uses the Gemini API to classify synthetic support tickets, draft replies, run automated quality checks, and wait for human approval. 51/51 tests passing.
+
 **Cage Night**
 
 3D MMA game built with Three.js and Playwright automated testing (striking, kicks, slips, and dodges live; clinch, takedowns, and ground game in progress).
